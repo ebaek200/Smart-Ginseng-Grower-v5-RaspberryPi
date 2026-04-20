@@ -1,0 +1,6 @@
+.DS_Store
+*.backup_*
+*-backups/
+fp-info-cache
+*.zip
+.history/

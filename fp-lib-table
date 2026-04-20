@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PiZeroHat")(type "KiCad")(uri "${KIPRJMOD}/PiZeroHat/lib/Raspberry_Pi_Zero_v.1.3_Hat.pretty")(options "")(descr "Raspberry Pi Zero HAT footprint"))
+  (lib (name "v5-local")(type "KiCad")(uri "${KIPRJMOD}/v5-local.pretty")(options "")(descr "v5 local footprints with 3D"))
+)
