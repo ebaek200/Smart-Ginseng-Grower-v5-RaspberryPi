@@ -171,45 +171,45 @@ def gen_schematic():
       )
       (symbol "Pi_Socket_2x20_1_1"
         (pin power_out line (at -15.24 25.4 0) (length 2.54) (name "3V3" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
-        (pin power_in line (at 15.24 25.4 180) (length 2.54) (name "5V" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 22.86 0) (length 2.54) (name "GPIO2/SDA1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
-        (pin power_in line (at 15.24 22.86 180) (length 2.54) (name "5V" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 20.32 0) (length 2.54) (name "GPIO3/SCL1" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+        (pin power_in line (at 15.24 25.4 180) (length 2.54) (name "***V" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 22.86 0) (length 2.54) (name "GPIO_XX/SDA1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+        (pin power_in line (at 15.24 22.86 180) (length 2.54) (name "***V" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 20.32 0) (length 2.54) (name "GPIO_XX/SCL1" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
         (pin power_in line (at 15.24 20.32 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 17.78 0) (length 2.54) (name "GPIO4" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 17.78 180) (length 2.54) (name "GPIO14/TXD" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 17.78 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 17.78 180) (length 2.54) (name "GPIO_XX/TXD" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
         (pin power_in line (at -15.24 15.24 0) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 15.24 180) (length 2.54) (name "GPIO15/RXD" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 12.7 0) (length 2.54) (name "GPIO17" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 12.7 180) (length 2.54) (name "GPIO18/PCM_CLK" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 10.16 0) (length 2.54) (name "GPIO27" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 15.24 180) (length 2.54) (name "GPIO_XX/RXD" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 12.7 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 12.7 180) (length 2.54) (name "GPIO_XX/PCM_CLK" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 10.16 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))
         (pin power_in line (at 15.24 10.16 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 7.62 0) (length 2.54) (name "GPIO22" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 7.62 180) (length 2.54) (name "GPIO23" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 7.62 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 7.62 180) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))
         (pin power_out line (at -15.24 5.08 0) (length 2.54) (name "3V3" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 5.08 180) (length 2.54) (name "GPIO24" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 2.54 0) (length 2.54) (name "GPIO10/MOSI" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 5.08 180) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 2.54 0) (length 2.54) (name "GPIO_XX/MOSI" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27)))))
         (pin power_in line (at 15.24 2.54 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 0 0) (length 2.54) (name "GPIO9/MISO" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 0 180) (length 2.54) (name "GPIO25" (effects (font (size 1.27 1.27)))) (number "22" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 -2.54 0) (length 2.54) (name "GPIO11/SCLK" (effects (font (size 1.27 1.27)))) (number "23" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 -2.54 180) (length 2.54) (name "GPIO8/CE0" (effects (font (size 1.27 1.27)))) (number "24" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 0 0) (length 2.54) (name "GPIO_XX/MISO" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 0 180) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "22" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 -2.54 0) (length 2.54) (name "GPIO_XX/SCLK" (effects (font (size 1.27 1.27)))) (number "23" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 -2.54 180) (length 2.54) (name "GPIO_XX/CE0" (effects (font (size 1.27 1.27)))) (number "24" (effects (font (size 1.27 1.27)))))
         (pin power_in line (at -15.24 -5.08 0) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "25" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 -5.08 180) (length 2.54) (name "GPIO7/CE1" (effects (font (size 1.27 1.27)))) (number "26" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 -5.08 180) (length 2.54) (name "GPIO_XX/CE1" (effects (font (size 1.27 1.27)))) (number "26" (effects (font (size 1.27 1.27)))))
         (pin bidirectional line (at -15.24 -7.62 0) (length 2.54) (name "ID_SD" (effects (font (size 1.27 1.27)))) (number "27" (effects (font (size 1.27 1.27)))))
         (pin bidirectional line (at 15.24 -7.62 180) (length 2.54) (name "ID_SC" (effects (font (size 1.27 1.27)))) (number "28" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 -10.16 0) (length 2.54) (name "GPIO5" (effects (font (size 1.27 1.27)))) (number "29" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 -10.16 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "29" (effects (font (size 1.27 1.27)))))
         (pin power_in line (at 15.24 -10.16 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "30" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 -12.7 0) (length 2.54) (name "GPIO6" (effects (font (size 1.27 1.27)))) (number "31" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 -12.7 180) (length 2.54) (name "GPIO12/PWM0" (effects (font (size 1.27 1.27)))) (number "32" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 -15.24 0) (length 2.54) (name "GPIO13" (effects (font (size 1.27 1.27)))) (number "33" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 -12.7 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "31" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 -12.7 180) (length 2.54) (name "GPIO_XX/PWM0" (effects (font (size 1.27 1.27)))) (number "32" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 -15.24 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "33" (effects (font (size 1.27 1.27)))))
         (pin power_in line (at 15.24 -15.24 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "34" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 -17.78 0) (length 2.54) (name "GPIO19" (effects (font (size 1.27 1.27)))) (number "35" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 -17.78 180) (length 2.54) (name "GPIO16" (effects (font (size 1.27 1.27)))) (number "36" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at -15.24 -20.32 0) (length 2.54) (name "GPIO26" (effects (font (size 1.27 1.27)))) (number "37" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 -20.32 180) (length 2.54) (name "GPIO20" (effects (font (size 1.27 1.27)))) (number "38" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 -17.78 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "35" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 -17.78 180) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "36" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at -15.24 -20.32 0) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "37" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 -20.32 180) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "38" (effects (font (size 1.27 1.27)))))
         (pin power_in line (at -15.24 -22.86 0) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "39" (effects (font (size 1.27 1.27)))))
-        (pin bidirectional line (at 15.24 -22.86 180) (length 2.54) (name "GPIO21" (effects (font (size 1.27 1.27)))) (number "40" (effects (font (size 1.27 1.27)))))
+        (pin bidirectional line (at 15.24 -22.86 180) (length 2.54) (name "GPIO_XX" (effects (font (size 1.27 1.27)))) (number "40" (effects (font (size 1.27 1.27)))))
       )
     )
 
@@ -504,7 +504,7 @@ def gen_schematic():
     comp("Device:Varistor", 65, 60, 0, "RV1", "14D471", 2, 69, 60, 65, 60)
     comp("SMPS_Mod:HLK_10M05", 82, 60, 0, "PS1", "HLK-10M05", 4, 82, 48, 82, 72)
     comp("Device:C", 104, 60, 0, "C1", "100uF/16V", 2, 109, 57, 109, 63)
-    comp("Device:C", 114, 60, 0, "C2", "100nF", 2, 119, 57, 119, 63)
+    comp("Device:C", 114, 60, 0, "C2", "***nF", 2, 119, 57, 119, 63)
 
     # --- J_IEC pin1 L → RV1 top → PS1 AC_L ---
     l_out = pa(35, 60, 12.7, 5.08)
@@ -605,23 +605,23 @@ def gen_schematic():
     # GPIO labels — 사용 핀만 연결 (라벨을 핀에서 충분히 떨어뜨림)
     # Left side (odd pins)
     left_gpio = [
-        (22.86, "I2C_SDA"),     # pin3: GPIO2
-        (20.32, "I2C_SCL"),     # pin5: GPIO3
-        (17.78, "DHT_DATA"),    # pin7: GPIO4
-        (12.7,  "WDT_LED"),     # pin11: GPIO17
-        (7.62,  "MODE_SW"),     # pin15: GPIO22
-        (-10.16, "RELAY1_DRV"), # pin29: GPIO5
-        (-12.7, "RELAY2_DRV"),  # pin31: GPIO6
-        (-15.24, "RELAY3_DRV"), # pin33: GPIO13
+        (22.86, "I2C_SDA"),     # pin3: GPIO_XX
+        (20.32, "I2C_SCL"),     # pin5: GPIO_XX
+        (17.78, "DHT_DATA"),    # pin7: GPIO_XX
+        (12.7,  "WDT_LED"),     # pin11: GPIO_XX
+        (7.62,  "MODE_SW"),     # pin15: GPIO_XX
+        (-10.16, "RELAY1_DRV"), # pin29: GPIO_XX
+        (-12.7, "RELAY2_DRV"),  # pin31: GPIO_XX
+        (-15.24, "RELAY3_DRV"), # pin33: GPIO_XX
     ]
     for py, net in left_gpio:
         p = pa(M, MY, -15.24, py)
         label(net, p[0]-7.62, p[1], 180)
         wire(p[0]-7.62, p[1], p[0], p[1])
 
-    # Right side (even pins): pin32=GPIO12(BUZZER)
+    # Right side (even pins): pin32=GPIO_XX(BUZZER)
     right_gpio = [
-        (-12.7, "BUZZER_DRV"),  # pin32: GPIO12/PWM0
+        (-12.7, "BUZZER_DRV"),  # pin32: GPIO_XX/PWM0
     ]
     for py, net in right_gpio:
         p = pa(M, MY, 15.24, py)
@@ -630,7 +630,7 @@ def gen_schematic():
 
     # =========== RELAY CH1 (조명) ===========
     comp("Q_NMOS:2N7002", 225, 65, 0, "Q1", "2N7002", 3, 233, 63, 233, 67)
-    comp("Device:R", 217, 75, 0, "R1", "10K", 2, 213, 75, 217, 75)
+    comp("Device:R", 217, 75, 0, "R1", "***K", 2, 213, 75, 217, 75)
     comp("D_SMD:1N4148W", 237, 58, 270, "D1", "1N4148W", 2, 242, 58, 242, 61)
     comp("Relay:G5LE_1", 260, 65, 0, "K1", "G5LE-1_LED", 5, 260, 53, 260, 77)
     comp("Connector:Screw_Terminal_01x03", 290, 63, 0, "J2", "LED_AC_OUT", 3, 290, 55, 290, 73)
@@ -659,7 +659,7 @@ def gen_schematic():
         jp = pa(290, 63, -3.81, jpy); label(tag, jp[0]-2.54, jp[1], 180); wire(jp[0]-2.54, jp[1], jp[0], jp[1])
 
     # LED_RLY1: 릴레이 ON 표시 칩 LED
-    comp("Device:R", 245, 56, 0, "R4", "1K", 2, 249, 56, 245, 56, fp_override="Resistor_SMD:R_0805_2012Metric")
+    comp("Device:R", 245, 56, 0, "R4", "***K", 2, 249, 56, 245, 56, fp_override="Resistor_SMD:R_0805_2012Metric")
     comp("Device:LED", 245, 64, 90, "LED_K1", "Red_0805", 2, 249, 64, 245, 64, fp_override="LED_SMD:LED_0805_2012Metric")
     power("power:+5V", 245, 49, "+5V"); wire(245, 49, 245, 52.19)
     wire(245, 59.81, 245, 60.19)
@@ -667,7 +667,7 @@ def gen_schematic():
 
     # =========== RELAY CH2 (모터) ===========
     comp("Q_NMOS:2N7002", 225, 128, 0, "Q2", "2N7002", 3, 233, 126, 233, 130)
-    comp("Device:R", 217, 138, 0, "R2", "10K", 2, 213, 138, 217, 138)
+    comp("Device:R", 217, 138, 0, "R2", "***K", 2, 213, 138, 217, 138)
     comp("D_SMD:1N4148W", 237, 121, 270, "D2", "1N4148W", 2, 242, 121, 242, 124)
     comp("Relay:G5LE_1", 260, 128, 0, "K2", "G5LE-1_Motor", 5, 260, 116, 260, 140)
     comp("Connector:Screw_Terminal_01x03", 290, 126, 0, "J3", "Motor_AC_OUT", 3, 290, 118, 290, 136)
@@ -686,7 +686,7 @@ def gen_schematic():
         kp = pa(260, 128, 10.16, kpy); label(tag, kp[0]+2.54, kp[1], 0); wire(kp[0], kp[1], kp[0]+2.54, kp[1])
         jp = pa(290, 126, -3.81, jpy); label(tag, jp[0]-2.54, jp[1], 180); wire(jp[0]-2.54, jp[1], jp[0], jp[1])
 
-    comp("Device:R", 245, 119, 0, "R5", "1K", 2, 249, 119, 245, 119, fp_override="Resistor_SMD:R_0805_2012Metric")
+    comp("Device:R", 245, 119, 0, "R5", "***K", 2, 249, 119, 245, 119, fp_override="Resistor_SMD:R_0805_2012Metric")
     comp("Device:LED", 245, 127, 90, "LED_K2", "Red_0805", 2, 249, 127, 245, 127, fp_override="LED_SMD:LED_0805_2012Metric")
     power("power:+5V", 245, 112, "+5V"); wire(245, 112, 245, 115.19)
     wire(245, 122.81, 245, 123.19)
@@ -694,7 +694,7 @@ def gen_schematic():
 
     # =========== RELAY CH3 (예비) ===========
     comp("Q_NMOS:2N7002", 225, 188, 0, "Q3", "2N7002", 3, 233, 186, 233, 190)
-    comp("Device:R", 217, 198, 0, "R3", "10K", 2, 213, 198, 217, 198)
+    comp("Device:R", 217, 198, 0, "R3", "***K", 2, 213, 198, 217, 198)
     comp("D_SMD:1N4148W", 237, 181, 270, "D3", "1N4148W", 2, 242, 181, 242, 184)
     comp("Relay:G5LE_1", 260, 188, 0, "K3", "G5LE-1_SPARE", 5, 260, 176, 260, 200)
     comp("Connector:Screw_Terminal_01x03", 290, 186, 0, "J4", "SPARE_AC_OUT", 3, 290, 178, 290, 196)
@@ -713,7 +713,7 @@ def gen_schematic():
         kp = pa(260, 188, 10.16, kpy); label(tag, kp[0]+2.54, kp[1], 0); wire(kp[0], kp[1], kp[0]+2.54, kp[1])
         jp = pa(290, 186, -3.81, jpy); label(tag, jp[0]-2.54, jp[1], 180); wire(jp[0]-2.54, jp[1], jp[0], jp[1])
 
-    comp("Device:R", 245, 179, 0, "R6", "1K", 2, 249, 179, 245, 179, fp_override="Resistor_SMD:R_0805_2012Metric")
+    comp("Device:R", 245, 179, 0, "R6", "***K", 2, 249, 179, 245, 179, fp_override="Resistor_SMD:R_0805_2012Metric")
     comp("Device:LED", 245, 187, 90, "LED_K3", "Red_0805", 2, 249, 187, 245, 187, fp_override="LED_SMD:LED_0805_2012Metric")
     power("power:+5V", 245, 172, "+5V"); wire(245, 172, 245, 175.19)
     wire(245, 182.81, 245, 183.19)
@@ -760,13 +760,13 @@ def gen_schematic():
     wire(g[0]-3.81, g[1]+3.81, g[0]-3.81, g[1]); wire(g[0]-3.81, g[1], g[0], g[1])
     d = pa(115, 170, 7.62, 1.27); label("DHT_DATA", d[0]+2.54, d[1], 0); wire(d[0], d[1], d[0]+2.54, d[1])
     # R7: DHT22 풀업 10K
-    comp("Device:R", 132, 162, 0, "R7", "10K", 2, 136, 162, 132, 162)
+    comp("Device:R", 132, 162, 0, "R7", "***K", 2, 136, 162, 132, 162)
     power("power:+3V3", 132, 155, "+3V3"); wire(132, 155, 132, 158.19)
     label("DHT_DATA", 134.62, 165.81, 0); wire(132, 165.81, 134.62, 165.81)
 
     # =========== BUZZER (Q4 + R8 + BZ1) ===========
     comp("Q_NMOS:2N7002", 40, 228, 0, "Q4", "2N7002", 3, 48, 226, 48, 230)
-    comp("Device:R", 32, 238, 0, "R8", "10K", 2, 28, 238, 32, 238)
+    comp("Device:R", 32, 238, 0, "R8", "***K", 2, 28, 238, 32, 238)
     comp("Device:Buzzer", 42.54, 218, 0, "BZ1", "Active_Buzzer", 2, 47, 218, 42.54, 218)
     g = pa(40, 228, -5.08, 0); label("BUZZER_DRV", g[0]-2.54, g[1], 180); wire(g[0]-2.54, g[1], g[0], g[1])
     label("BUZZER_DRV", 30, 234.19, 180); wire(30, 234.19, 32, 234.19)
@@ -776,16 +776,16 @@ def gen_schematic():
     power("power:+5V", 42.54, 210, "+5V"); wire(42.54, 210, 42.54, 212.92)
 
     # =========== CONTROLS (MODE SW + WDT LED + PWR LED) ===========
-    # SW1: MODE 버튼 (GPIO22)
+    # SW1: MODE 버튼 (GPIO_XX)
     comp("Device:SW_Push", 115, 220, 0, "SW1", "MODE", 2, 115, 214, 115, 224)
     s1 = pa(115, 220, -5.08, 0); label("MODE_SW", s1[0]-2.54, s1[1], 180); wire(s1[0]-2.54, s1[1], s1[0], s1[1])
     s2 = pa(115, 220, 5.08, 0); power("power:GND", s2[0]+3.81, s2[1], "GND"); wire(s2[0], s2[1], s2[0]+3.81, s2[1])
     # R12: MODE 풀업 10K
-    comp("Device:R", 105, 213, 0, "R12", "10K", 2, 101, 213, 105, 213)
+    comp("Device:R", 105, 213, 0, "R12", "***K", 2, 101, 213, 105, 213)
     power("power:+3V3", 105, 206, "+3V3"); wire(105, 206, 105, 209.19)
     label("MODE_SW", 103, 216.81, 180); wire(103, 216.81, 105, 216.81)
 
-    # R10: WDT LED (GPIO17 → R10 330Ω → LED1 Green → GND)
+    # R10: WDT LED (GPIO_XX → R10 330Ω → LED1 Green → GND)
     comp("Device:R", 145, 218, 0, "R10", "330", 2, 149, 218, 145, 218, fp_override="Resistor_SMD:R_0805_2012Metric")
     label("WDT_LED", 143, 214.19, 180); wire(143, 214.19, 145, 214.19)
     comp("Device:LED", 145, 226, 0, "LED1", "Green", 2, 149, 226, 145, 226)
@@ -793,7 +793,7 @@ def gen_schematic():
     power("power:GND", 145, 233, "GND"); wire(145, 229.81, 145, 233)
 
     # R11 + LED2: 전원 표시 LED (+5V → R11 1K → LED2 Blue → GND)
-    comp("Device:R", 165, 218, 0, "R11", "1K", 2, 169, 218, 165, 218, fp_override="Resistor_SMD:R_0805_2012Metric")
+    comp("Device:R", 165, 218, 0, "R11", "***K", 2, 169, 218, 165, 218, fp_override="Resistor_SMD:R_0805_2012Metric")
     power("power:+5V", 165, 211, "+5V"); wire(165, 211, 165, 214.19)
     comp("Device:LED", 165, 226, 0, "LED2", "Blue_PWR", 2, 169, 226, 165, 226)
     wire(165, 221.81, 165, 222.19)
@@ -831,11 +831,11 @@ def gen_schematic():
     dy = 265
     for dx, ref_e, ref_c, rail, lbl in decap_data:
         plib = "power:+5V" if rail == "+5V" else "power:+3V3"
-        comp("Device:C", dx, dy, 0, ref_e, "100uF", 2, dx+4, dy-2, dx+4, dy+2)
+        comp("Device:C", dx, dy, 0, ref_e, "***uF", 2, dx+4, dy-2, dx+4, dy+2)
         power(plib, dx, dy-7, rail); wire(dx, dy-7, dx, dy-3.81)
         power("power:GND", dx, dy+7, "GND"); wire(dx, dy+3.81, dx, dy+7)
         if ref_c:
-            comp("Device:C", dx+10, dy, 0, ref_c, "100nF", 2, dx+14, dy-2, dx+14, dy+2)
+            comp("Device:C", dx+10, dy, 0, ref_c, "***nF", 2, dx+14, dy-2, dx+14, dy+2)
             power(plib, dx+10, dy-7, rail); wire(dx+10, dy-7, dx+10, dy-3.81)
             power("power:GND", dx+10, dy+7, "GND"); wire(dx+10, dy+3.81, dx+10, dy+7)
         text(lbl, dx-2, dy+10, 1.0, False)

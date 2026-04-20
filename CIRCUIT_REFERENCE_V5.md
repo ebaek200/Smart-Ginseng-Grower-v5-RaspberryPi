@@ -37,15 +37,15 @@
 
 | RPi GPIO | 핀번호 | 넷 | 기능 | 비고 |
 |----------|--------|-----|------|------|
-| 2 | 3 | I2C_SDA | ADS1115 SDA | Pi 내장 1.8K 풀업 |
-| 3 | 5 | I2C_SCL | ADS1115 SCL | Pi 내장 1.8K 풀업 |
+| 2 | 3 | I2C_SDA | ADS1115 SDA | Pi 내장 1.***K 풀업 |
+| 3 | 5 | I2C_SCL | ADS1115 SCL | Pi 내장 1.***K 풀업 |
 | 4 | 7 | DHT_DATA | DHT22 온습도 | R7 10K 외부 풀업 |
 | 5 | 29 | RELAY1_DRV | CH1 조명 릴레이 | R1 10K 풀다운 |
 | 6 | 31 | RELAY2_DRV | CH2 수분 모터 릴레이 | R2 10K 풀다운 |
 | 12 | 32 | BUZZER_DRV | 피에조 부저 (HW PWM0) | R8 10K 풀다운 |
 | 13 | 33 | RELAY3_DRV | CH3 예비 릴레이 | R3 10K 풀다운 |
-| 17 | 11 | WDT_LED | 워치독 LED (Green) | R10 330Ω |
-| 22 | 15 | MODE_SW | 모드 버튼 | R12 10K 풀업, 눌림=LOW |
+| 17 | 11 | WDT_LED | 워치독 LED (Green) | R10 ***Ω |
+| 22 | 15 | MODE_SW | 모드 버튼 | R12 ***K 풀업, 눌림=LOW |
 
 ## 전원 예산 (HLK-10M05 5V/2A)
 
@@ -77,8 +77,8 @@
 | J_IEC | IEC C14 입력 | SW+Fuse+Indicator 내장 | Molex KK-254 5P |
 | RV1 | 바리스터 | 14D471 | RV_Disc_D12mm |
 | PS1 | SMPS | HLK-10M05 (5V/2A) | Hi-Link HLK-10Mxx |
-| C1 | 전해 캡 | 100uF/16V | C_0805 |
-| C2 | 세라믹 캡 | 100nF | C_0805 |
+| C1 | 전해 캡 | ***uF/16V | C_0805 |
+| C2 | 세라믹 캡 | ***nF | C_0805 |
 
 ### MCU 소켓 (1개)
 | Ref | 부품 | 값/사양 | 풋프린트 |
@@ -137,7 +137,7 @@
 ### LED + 스위치 (5개)
 | Ref | 부품 | 값/사양 | 풋프린트 |
 |-----|------|---------|---------|
-| R10 | WDT 한류 | 330Ω | R_0805 |
+| R10 | WDT 한류 | ***Ω | R_0805 |
 | LED1 | 워치독 | Green 3mm | LED_D3.0mm |
 | R11 | PWR 한류 | 1K | R_0805 |
 | LED2 | 전원 | Blue 3mm | LED_D3.0mm |
@@ -146,12 +146,12 @@
 ### 디커플링 (6개)
 | Ref | 부품 | 값/사양 | 레일 |
 |-----|------|---------|------|
-| C3 | 전해 | 100uF | +5V (Pi) |
-| C4 | 세라믹 | 100nF | +5V (Pi) |
-| C5 | 전해 | 100uF | +3V3 (ADS1115) |
-| C6 | 세라믹 | 100nF | +3V3 (ADS1115) |
-| C7 | 전해 | 100uF | +3V3 (DHT22) |
-| C8 | 세라믹 | 100nF | +3V3 (DHT22) |
+| C3 | 전해 | ***uF | +5V (Pi) |
+| C4 | 세라믹 | ***nF | +5V (Pi) |
+| C5 | 전해 | ***uF | +3V3 (ADS1115) |
+| C6 | 세라믹 | ***nF | +3V3 (ADS1115) |
+| C7 | 전해 | ***uF | +3V3 (DHT22) |
+| C8 | 세라믹 | ***nF | +3V3 (DHT22) |
 
 ### R12: MODE 풀업 (1개)
 | Ref | 부품 | 값/사양 | 풋프린트 |
@@ -183,18 +183,18 @@
 | 1 | +5V | 5V 전원 레일 |
 | 2 | GND | 접지 |
 | 3 | +3V3 | 3.3V 전원 (Pi 출력) |
-| 4 | RELAY1_DRV | GPIO5 → Q1 게이트 |
-| 5 | RELAY2_DRV | GPIO6 → Q2 게이트 |
-| 6 | RELAY3_DRV | GPIO13 → Q3 게이트 |
+| 4 | RELAY1_DRV | GPIO_XX → Q1 게이트 |
+| 5 | RELAY2_DRV | GPIO_XX → Q2 게이트 |
+| 6 | RELAY3_DRV | GPIO_XX → Q3 게이트 |
 | 7 | RLY1_N | K1 코일(-) 넷 |
 | 8 | RLY2_N | K2 코일(-) 넷 |
 | 9 | RLY3_N | K3 코일(-) 넷 |
-| 10 | I2C_SDA | GPIO2 ↔ ADS1115 SDA |
-| 11 | I2C_SCL | GPIO3 ↔ ADS1115 SCL |
-| 12 | DHT_DATA | GPIO4 ↔ DHT22 DATA |
-| 13 | MODE_SW | GPIO22 ← SW1 |
-| 14 | WDT_LED | GPIO17 → R10 → LED1 |
-| 15 | BUZZER_DRV | GPIO12 → Q4 게이트 |
+| 10 | I2C_SDA | GPIO_XX ↔ ADS1115 SDA |
+| 11 | I2C_SCL | GPIO_XX ↔ ADS1115 SCL |
+| 12 | DHT_DATA | GPIO_XX ↔ DHT22 DATA |
+| 13 | MODE_SW | GPIO_XX ← SW1 |
+| 14 | WDT_LED | GPIO_XX → R10 → LED1 |
+| 15 | BUZZER_DRV | GPIO_XX → Q4 게이트 |
 | 16 | TDS_SIG | ADS1115 A0 ← J5 |
 | 17 | TURB_SIG | ADS1115 A1 ← J6 |
 | 18-20 | K1_COM/NO/NC | 릴레이 1 접점 |
@@ -212,7 +212,7 @@
 | DS3231 RTC | Pi NTP |
 | TM1637 FND x3 | 웹 대시보드 |
 | VS1838B IR | 웹/앱 제어 |
-| MAX485 + R11 120Ω | Pi WiFi 네이티브 |
+| MAX485 + R11 ***Ω | Pi WiFi 네이티브 |
 | SD카드 모듈 (J7 6P) | Pi microSD 내장 |
 | 서브 PCB 전체 (21부품) | 불필요 |
 | 12P 헤더 (J5) | 서브 PCB 삭제 |
